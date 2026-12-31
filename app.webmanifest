@@ -1,0 +1,17 @@
+{
+  "id":"/cargo-valera/",
+  "name":"CARGO",
+  "short_name":"CARGO",
+  "description":"Заказы, грузы, клиенты и финансы байера",
+  "lang":"ru",
+  "start_url":"/cargo-valera/",
+  "scope":"/cargo-valera/",
+  "display":"standalone",
+  "theme_color":"#010708",
+  "background_color":"#243242",
+  "icons":[
+    {"src":"/cargo-valera/arrow-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/cargo-valera/arrow-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"/cargo-valera/arrow-mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
